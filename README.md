@@ -2,8 +2,7 @@
 
 `ltvox-esp32c3` 的纯 Rust 重写（`#![no_std]`、无 C/asm），提供三部分：
 
-> **修改声明**：本 crate 是基于 `ltvox-esp32c3`（https://github.com/lotsbiss/ltvox-esp32c3，
-> Copyright 2026 lotsbiss and the LtVox contributors）的修改版：C/C++ 引擎与文本前端重写为纯 Rust、声码器仿射层加入 8 帧批处理、
+> **修改声明**：本 crate 是基于 ([ltvox-esp32c3](https://github.com/lotsbiss/ltvox-esp32c3)，Copyright 2026 lotsbiss and the LtVox contributors）的修改版：C/C++ 引擎与文本前端重写为纯 Rust、声码器仿射层加入 8 帧批处理、
 > 资源以编译期静态切片形式内嵌。修改部分版权 2026 the nano-esp32c6-demos contributors，
 > 与上游同为 Apache-2.0；完整归属见 `NOTICE`。
 
